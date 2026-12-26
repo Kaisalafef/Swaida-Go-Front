@@ -100,7 +100,7 @@ class _BackGuardState extends State<BackGuard> {
     // المعالجة الفعلية تتم في BackGuardObserver.
     return PopScope(
       canPop: false,
-      onPopInvoked: (_) {},
+      onPopInvokedWithResult: (didPop, result) {},
       child: widget.child,
     );
   }

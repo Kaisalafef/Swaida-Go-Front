@@ -53,16 +53,15 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyBzmDVdELZPygUQQkO9k53s9GBMAM_DFss',
     appId: '1:47623649940:android:308e3a629a2f41a87d1281',
     messagingSenderId: '47623649940',
-    projectId: 'swaida-go',
-    storageBucket: 'swaida-go.firebasestorage.app',
+    projectId: 'sweida-go',
+    storageBucket: 'sweida-go.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBzmDVdELZPygUQQkO9k53s9GBMAM_DFss',
-    appId: '1:47623649940:android:308e3a629a2f41a87d1281',
+    apiKey: 'AIzaSyAxInZPMpXzev4lUAnnSvC3G_gdzQ51Gp4',
+    appId: '1:47623649940:ios:3396cff5a2fec6897d1281',
     messagingSenderId: '47623649940',
-    projectId: 'swaida-go',
-    storageBucket: 'swaida-go.firebasestorage.app',
+    projectId: 'sweida-go',
+    storageBucket: 'sweida-go.firebasestorage.app',
     iosBundleId: 'com.Sweidago.app',
   );
 }
