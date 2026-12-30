@@ -21,6 +21,7 @@
 //             ├─ admin      → /admin/dashboard
 //             └─ subscriber → /home
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:go_router/go_router.dart';
@@ -42,9 +43,11 @@ import '../../features/admin/presentation/screens/admin_fund_transfer_screen.dar
 import '../../features/admin/presentation/screens/admin_fund_report_screen.dart';
 import '../../features/admin/presentation/screens/admin_historical_payments_screen.dart';
 import '../../features/admin/presentation/screens/admin_staff_screen.dart';
+import '../../features/subscriber/presentation/screens/payment_browser_screen.dart';
 import '../../features/subscriber/presentation/screens/subscription_setup_screen.dart';
 import '../../features/subscriber/presentation/screens/subscriber_home_screen.dart';
 import '../../features/subscriber/presentation/screens/payment_webview_screen.dart';
+
 import '../../features/subscriber/presentation/screens/confirmation_screen.dart';
 import '../../features/subscriber/presentation/screens/profile_screen.dart';
 import '../../features/subscriber/presentation/screens/about_screen.dart';
@@ -188,7 +191,9 @@ final GoRouter appRouter = GoRouter(
             ),
           );
         }
-        return PaymentWebViewScreen(session: session);
+        return defaultTargetPlatform == TargetPlatform.iOS
+            ? PaymentBrowserScreen(session: session)
+            : PaymentWebViewScreen(session: session);
       },
     ),
     GoRoute(
